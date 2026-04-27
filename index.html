@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Survival Analysis Project | 马硕峰 12313113</title>
+    <style>
+        body { font-family: Arial; max-width: 900px; margin: 0 auto; padding: 30px; line-height: 1.6; }
+        h1, h2, h3 { color: #2c3e50; }
+        hr { margin: 30px 0; }
+    </style>
+</head>
+<body>
+    <h1>Project: Big Data Analysis & Survival Analysis</h1>
+    <p><strong>Student:</strong> 马硕峰 | <strong>ID:</strong> 12313113</p>
+    <hr>
+
+    <h2>Part 2: Survival Analysis (核心展示)</h2>
+
+    <h3>1. Introduction</h3>
+    <p>This project applies survival analysis to a telecom customer churn dataset. It uses Kaplan-Meier estimation, Cox Proportional Hazards model, and AFT model to identify key churn factors and build a Customer Lifetime Value (CLV) evaluation tool.</p>
+
+    <h3>2. Data & Cohort</h3>
+    <p>Dataset: IBM telecom churn data (7,043 customers)<br>
+    Cohort: 3,351 customers with month-to-month contracts and internet services.</p>
+
+    <h3>3. Kaplan-Meier Survival Analysis</h3>
+    <ul>
+        <li>Median customer survival time: ~34 months</li>
+        <li>OnlineSecurity, TechSupport, and InternetService show strong separation in survival curves</li>
+        <li>Log-rank tests confirm significant differences between groups</li>
+    </ul>
+
+    <h3>4. Cox Proportional Hazards Model</h3>
+    <ul>
+        <li>Key predictors: Dependents, InternetService, OnlineBackup, TechSupport</li>
+        <li>DSL customers have ~80% churn risk of Fiber customers</li>
+        <li>Proportional hazards assumption partially violated for some variables</li>
+    </ul>
+
+    <h3>5. Accelerated Failure Time (AFT) Model</h3>
+    <ul>
+        <li>Distribution: Log-Logistic</li>
+        <li>DeviceProtection, OnlineSecurity, and TechSupport significantly extend customer tenure</li>
+    </ul>
+
+    <h3>6. CLV Dashboard & Business Insights</h3>
+    <ul>
+        <li>Interactive dashboard for CLV calculation</li>
+        <li>Supports CAC budgeting and customer segmentation decisions</li>
+        <li>Helps identify high-risk churn groups for retention strategies</li>
+    </ul>
+
+    <hr>
+    <p>Website deployed via GitHub Pages | Domain: mashuofeng.me | HTTPS enabled</p>
+</body>
+</html>
